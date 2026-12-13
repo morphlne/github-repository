@@ -1,0 +1,28 @@
+{
+  "repositories": [
+    {
+      "repositoryOwnerLogin": "username",
+      "repositoryName": "project_1",
+      "branches": [
+        {
+          "branchName": "master",
+          "lastCommitSha": "e8121c6e2f574d88d2a991a14ee4e1ce8dbdb143"
+        },
+        {
+          "branchName": "feature",
+          "lastCommitSha": "85beb1945dc364a3acade3f92ac1f10a05760afb"
+        }
+      ]
+    },
+    {
+      "repositoryOwnerLogin": "username",
+      "repositoryName": "project_2",
+      "branches": [
+        {
+          "branchName": "master",
+          "lastCommitSha": "954eadcb4dbb56279fc63761ddaee7112abc7edf"
+        }
+      ]
+    }
+  ]
+}

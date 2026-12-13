@@ -1,0 +1,10 @@
+[
+  {
+    "name": "master",
+    "commit": {
+      "sha": "954eadcb4dbb56279fc63761ddaee7112abc7edf",
+      "url": "https://api.github.com/repos/username/project_1/commits/954eadcb4dbb56279fc63761ddaee7112abc7edf"
+    },
+    "protected": false
+  }
+]

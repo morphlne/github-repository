@@ -85,4 +85,3 @@ More about authentication on [docs.github.com](https://docs.github.com/en/rest/a
 * Retry on error & circuit breaker
 * Implement cache 
 * Username validation ([pattern](https://github.com/shinnn/github-username-regex))
-* Unit & integration tests
