@@ -20,16 +20,17 @@ public class WebClientConfiguration {
 
     @Bean
     public WebClient webClient(
+            @Value("${github.api.url}") String url,
             @Value("${github.header.auth}") String auth,
             @Value("${github.header.accept}") String accept,
-            @Value("${github.header.apiVersion}") String apiVersion
+            @Value("${github.api.version}") String apiVersion
     ) {
         var twoMegabytes = 2 * 1024 * 1024;
         var strategies = ExchangeStrategies.builder()
                 .codecs(codecs -> codecs.defaultCodecs().maxInMemorySize(twoMegabytes))
                 .build();
         return WebClient.builder()
-                .baseUrl("https://api.github.com")
+                .baseUrl(url)
                 .defaultHeaders(headers -> {
                     if (StringUtils.isNotBlank(auth)) {
                         headers.setBearerAuth(auth);
